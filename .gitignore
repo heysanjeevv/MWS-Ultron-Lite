@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# Build output (py2app)
+build/
+dist/
+*.app
+# Secrets: keys belong in ~/Library/Application Support/Friday/.env, never in this repo
+.env
+*.env
+# macOS
+.DS_Store
+build-lite/
+dist-lite/
+app.log
+conversation.json
+settings.json
